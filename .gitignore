@@ -1,0 +1,7 @@
+*.vvp
+*.vcd
+*.o
+*.out
+RunIcarus.bat
+IcarusCommands.txt
+sim.vvp
